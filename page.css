@@ -78,7 +78,11 @@ td:last-child, th:last-child { padding-right: var(--s2); }
 thead th, thead th:first-child { height: 40px; color: var(--muted); font-size: var(--small); font-weight: 400; }
 .under { margin-top: var(--s1); }
 @media (min-width: 480px) { th + th, td { width: 80px; } }
-@media (max-width: 359px) { th:nth-child(3), td:nth-child(3) { display: none; } } /* a small phone: today and 30 days */
+.visits { display: grid; gap: var(--s1); }
+.visits h3:first-child { margin-top: 0; }
+.visits .rows + h3, .visits .rows + ul { margin-top: var(--s2); }
+@media (max-width: 479px) { th:nth-child(3), td:nth-child(3) { display: none; } } /* a phone: today, this month and all */
+@media (max-width: 359px) { th:nth-child(4), td:nth-child(4) { display: none; } } /* a small phone: today and all */
 
 .news li { display: grid; grid-template-columns: 88px 1fr; gap: var(--s1); padding-block: var(--s1); }
 .news time { color: var(--muted); font-size: var(--small); line-height: 1.7rem; font-variant-numeric: tabular-nums; }
