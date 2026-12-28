@@ -69,6 +69,17 @@ dt { color: var(--muted); font-size: var(--small); }
 dd { font-weight: 500; }
 .body .rows { background: none; }
 
+/* Visits: site names left, numbers right under each other */
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+tr { border-bottom: 1px solid var(--line); }
+th, td { height: 48px; padding-left: var(--s1); text-align: right; font-weight: 500; white-space: nowrap; }
+th:first-child { padding-left: var(--s2); text-align: left; font-weight: 400; }
+td:last-child, th:last-child { padding-right: var(--s2); }
+thead th, thead th:first-child { height: 40px; color: var(--muted); font-size: var(--small); font-weight: 400; }
+.under { margin-top: var(--s1); }
+@media (min-width: 480px) { th + th, td { width: 80px; } }
+@media (max-width: 359px) { th:nth-child(3), td:nth-child(3) { display: none; } } /* a small phone: today and 30 days */
+
 .news li { display: grid; grid-template-columns: 88px 1fr; gap: var(--s1); padding-block: var(--s1); }
 .news time { color: var(--muted); font-size: var(--small); line-height: 1.7rem; font-variant-numeric: tabular-nums; }
 
